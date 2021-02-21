@@ -1,3 +1,5 @@
+![review_sentiment_analysis_model](https://user-images.githubusercontent.com/52379950/108626210-62689380-7492-11eb-8126-b722466a4099.png)
+
 - ### ``` review_sentiment_analysis.ipynb```:
 
 Load crawled reviews from e-commerce platform.  ```assets/review_sentences_with_sentiment.csv``` was used to train this model.
